@@ -1,0 +1,5 @@
+
+# Données et fichiers locaux (ne pas publier)
+/database/*.sqlite
+/storage/app/public/factures/
+/D:*
